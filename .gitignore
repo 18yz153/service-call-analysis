@@ -9,7 +9,7 @@
 # Large JSON files (keep clean versions only)
 transcript_full.json
 llm_chunks.json
-utterances_clean.json
+/utterances_clean.json
 
 # Python cache
 __pycache__/
