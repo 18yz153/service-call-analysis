@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Service Call Analysis</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="page-header">
+    <div>
+      <h1>Service Call Recording Analysis</h1>
+      <p class="subtitle">Transcript and compliance insights for HVAC service call</p>
+    </div>
+    <div class="badges">
+      <span class="badge" id="callTypeBadge">Call Type</span>
+      <span class="badge outline" id="overallBadge">Overall</span>
+    </div>
+  </header>
+
+  <section class="summary" id="summary"></section>
+
+  <main class="layout">
+    <section class="panel transcript-panel">
+      <div class="panel-header">
+        <h2>Transcript</h2>
+        <div class="legend">
+          <span class="legend-item speaker-a">Technician</span>
+          <span class="legend-item speaker-b">Customer</span>
+        </div>
+      </div>
+      <div id="transcript" class="transcript"></div>
+    </section>
+
+    <section class="panel analysis-panel">
+      <div class="panel-header sticky">
+        <div>
+          <h2>Analysis</h2>
+          <p class="small">Click a stage to jump</p>
+        </div>
+        <nav id="stageNav" class="stage-nav"></nav>
+      </div>
+      <div id="analysis" class="analysis"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Generated for take-home assignment. Data sources: AssemblyAI transcription.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

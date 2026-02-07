@@ -1,0 +1,181 @@
+{
+    "meta": {
+      "callType": "Consultation (post-repair)",
+      "summary": "Technician completed a repair and transitioned into a detailed sales consultation for system replacement. The technician presented four options, with the customer showing strong interest in a Bosch heat pump due to noise concerns and upward venting. The call ended with the customer paying for the repair and deferring the replacement decision to consult with his wife, despite the technician's attempt to close immediately to waive the repair fee.",
+      "overallAssessment": "Strong technical and consultative performance. The technician demonstrated excellent knowledge of rebates, equipment types, and financing, though the closing attempt was slightly aggressive given the customer's clear desire to wait.",
+      "participants": {
+        "A": "Technician",
+        "B": "Customer"
+      },
+      "tools": [
+        "AssemblyAI"
+      ]
+    },
+    "stages": [
+      {
+        "id": "introduction",
+        "title": "Introduction",
+        "coverage": "Partial",
+        "evidence": [
+          {
+            "start_ms": 12160,
+            "end_ms": 19360,
+            "quote": "Hey Luis, got you all done. The reason that took so long is I just kind of also built all your equipment options when I was out there too."
+          }
+        ],
+        "analysis": [
+          "The recording starts mid-interaction, immediately after the repair is finished.",
+          "Technician sets the stage well by explaining why the service took longer (building options)."
+        ],
+        "recommendations": [
+          "Ensure recording captures the initial greeting upon arrival to verify proper ID and uniform checks."
+        ]
+      },
+      {
+        "id": "diagnosis",
+        "title": "Problem Diagnosis",
+        "coverage": "Good",
+        "evidence": [
+          {
+            "start_ms": 50140,
+            "end_ms": 85990,
+            "quote": "So all I can say, definitely band-aid... And we still have those mold and those issues issues."
+          },
+          {
+            "start_ms": 85990,
+            "end_ms": 112750,
+            "quote": "I would say a month to 2 months, I think we'll start to see, or even sooner, we'll start to see the efficiency drop again."
+          }
+        ],
+        "analysis": [
+          "Technician clearly identifies the current repair as a temporary fix ('band-aid').",
+          "Highlights recurring issues (mold, efficiency drop) to create urgency for replacement."
+        ],
+        "recommendations": [
+          "None; the technician effectively leveraged the diagnosis to bridge into sales."
+        ]
+      },
+      {
+        "id": "solution",
+        "title": "Solution Explanation",
+        "coverage": "Good",
+        "evidence": [
+          {
+            "start_ms": 50140,
+            "end_ms": 50140,
+            "quote": "Uh, just did a really fancy charge there for you and got you in good shape."
+          },
+          {
+            "start_ms": 50140,
+            "end_ms": 50140,
+            "quote": "and now we have that 20-degree difference as well."
+          }
+        ],
+        "analysis": [
+          "Technician validated the repair success using temperature splits (20-degree difference).",
+          "Used technical data to prove the system was currently working while managing expectations."
+        ],
+        "recommendations": [
+          "Keep terminology simple; 'fancy charge' is vague but acceptable in this casual context."
+        ]
+      },
+      {
+        "id": "upsell",
+        "title": "Upsell Attempts",
+        "coverage": "Good",
+        "evidence": [
+          {
+            "start_ms": 128110,
+            "end_ms": 128110,
+            "quote": "There's either we replace like for like... The next step beyond that is maintaining gas heating, electric cooling, but upgrading efficiency."
+          },
+          {
+            "start_ms": 198540,
+            "end_ms": 198540,
+            "quote": "Heat pumps are actually just got introduced some more rebates. So even though those are the best possible system to install... those actually are getting quite affordable"
+          },
+          {
+            "start_ms": 1262260,
+            "end_ms": 1262260,
+            "quote": "It'S, uh, the brand is Bosch, uh, very highly reviewed... vents to the top."
+          }
+        ],
+        "analysis": [
+          "Extremely thorough presentation of 4 options.",
+          "Excellent knowledge of local rebates (Silicon Valley Clean Energy, Tech Clean California).",
+          "Technician adapted to customer's interest in upward venting (Bosch unit).",
+          "Addressed noise concerns proactively."
+        ],
+        "recommendations": [
+          "Great job adapting to the customer's specific objection (side venting) by pivoting to the Bosch unit."
+        ]
+      },
+      {
+        "id": "maintenance",
+        "title": "Maintenance Plan Offer",
+        "coverage": "Good",
+        "evidence": [
+          {
+            "start_ms": 449180,
+            "end_ms": 449180,
+            "quote": "If you're on this maintenance program with us, we actually completely match the manufacturer warranties. Got it. It's essentially 10 years parts and 10-year manufacturer warranty."
+          }
+        ],
+        "analysis": [
+          "Technician tied the maintenance program directly to warranty value.",
+          "This was presented as a benefit of the installation package rather than a standalone sale."
+        ],
+        "recommendations": [
+          "Ensure the maintenance plan is also offered for the current unit if the customer decides not to replace immediately (though the focus here was clearly replacement)."
+        ]
+      },
+      {
+        "id": "closing",
+        "title": "Closing & Thank You",
+        "coverage": "Partial",
+        "evidence": [
+          {
+            "start_ms": 1781180,
+            "end_ms": 1781180,
+            "quote": "it would be so much easier if I didn't have to charge for the repair today... So if we did feel comfortable with signing, what that would just look like on your end would just be a $1,000 down payment."
+          },
+          {
+            "start_ms": 1838820,
+            "end_ms": 1838820,
+            "quote": "Yeah, no, we won't do that today. Okay, sure. You send me information. the Yeah, I'll talk to her."
+          },
+          {
+            "start_ms": 1846260,
+            "end_ms": 1846260,
+            "quote": "And then, um, within 15 days, I will completely credit that back towards it."
+          }
+        ],
+        "analysis": [
+          "Technician attempted a 'waive the repair fee' close to incentivize immediate signing.",
+          "Customer politely but firmly rejected the immediate close to speak with spouse.",
+          "Technician gracefully retreated, explained the 15-day credit window, and collected payment for the repair."
+        ],
+        "recommendations": [
+          "The 'waive fee' tactic is standard, but be careful not to over-press when the 'spouse objection' is raised early."
+        ]
+      }
+    ],
+    "salesInsights": {
+      "signals": [
+        "Customer specifically asked about noise levels compared to current unit.",
+        "Customer explicitly stated: 'I'm not interested on the gas.'",
+        "Customer preferred the Bosch unit because it 'vents to the top'.",
+        "Customer engaged deeply on financing terms (interest rates vs. paying off early)."
+      ],
+      "positives": [
+        "Technician built great rapport (discussed pets/cats).",
+        "Technician was very knowledgeable about 'inverter' technology and explained it simply.",
+        "Technician listened to the customer's preference for upward venting and immediately provided a solution (Bosch).",
+        "Technician handled the 'spouse objection' professionally by offering to email narrowed-down estimates."
+      ],
+      "missedOpportunities": [
+        "The customer was very focused on noise. The technician could have offered to play a recording of the Bosch unit running (if available) to seal the deal on noise concerns.",
+        "The transition to asking for a $1,000 down payment felt a bit abrupt after the customer said he needed to talk to his wife."
+      ]
+    }
+}
