@@ -1,0 +1,842 @@
+[
+  {
+    "speaker": "A",
+    "start_ms": 12160,
+    "end_ms": 19360,
+    "text": "Hey Luis, got you all done. The reason that took so long is I just kind of also built all your equipment options when I was out there too."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 19360,
+    "end_ms": 20320,
+    "text": "Okay, sure."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 20960,
+    "end_ms": 23360,
+    "text": "Um, I'd love to wrap up with you here."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 23360,
+    "end_ms": 24320,
+    "text": "Of course, of course."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 25840,
+    "end_ms": 27680,
+    "text": "So what are you up to for the rest of the day?"
+  },
+  {
+    "speaker": "B",
+    "start_ms": 28080,
+    "end_ms": 28530,
+    "text": "Oh, keep here."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 28530,
+    "end_ms": 28556,
+    "text": "Yeah."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 28556,
+    "end_ms": 28658,
+    "text": "I do it today."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 28658,
+    "end_ms": 28760,
+    "text": "And you work from."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 28760,
+    "end_ms": 28940,
+    "text": "Working."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 28940,
+    "end_ms": 29120,
+    "text": "Home?"
+  },
+  {
+    "speaker": "B",
+    "start_ms": 35180,
+    "end_ms": 38780,
+    "text": "Yeah, yeah, most of the, most of the days. Sometimes I go to work."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 39260,
+    "end_ms": 43020,
+    "text": "I literally can't work from anywhere else but your home."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 43100,
+    "end_ms": 43740,
+    "text": "I right? Yeah, my job would be to know, create."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 50140,
+    "end_ms": 84160,
+    "text": "An AI robot. Yeah, AI is a big thing, man. But, um, so just to— let's go right to just the differences here. I just wanted to show you, um, So remember before how we had that that, before, that, uh, below freezing temperature at 41? It's good to see. Um, and now we have that 20-degree difference as well. Okay. Uh, just did a really fancy charge there for you and got you in good shape. Okay. So all I can say, definitely band-aid. Sure. Yeah, yeah, it is."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 84720,
+    "end_ms": 85760,
+    "text": "It's an old unit."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 85990,
+    "end_ms": 111190,
+    "text": "Right. So when it comes to just what to expect here in the future, I would say a month to 2 months, I think we'll start to see, or even sooner, we'll start to see the efficiency drop again. And we still have those mold and those issues issues. Yeah, yeah, yeah. So I did just want to show you some different equipment options. Of course. Oh my goodness, who is this?"
+  },
+  {
+    "speaker": "B",
+    "start_ms": 112750,
+    "end_ms": 113603,
+    "text": "Yeah, this is Michelangelo."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 113603,
+    "end_ms": 118230,
+    "text": "Come on, Michelangelo. No, it's okay, I love cats. Get out of here."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 118230,
+    "end_ms": 118590,
+    "text": "Aww."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 121630,
+    "end_ms": 126990,
+    "text": "I have 2 cats and 3 dogs at home, so we have quite the chaos household."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 127150,
+    "end_ms": 128110,
+    "text": "We have 2 cats."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 128110,
+    "end_ms": 197500,
+    "text": "There you go. Yeah, so the 2 equipment options, or there's a total of 4 that I built. There's either we replace like for like, which will naturally be more efficient even though it's just going to be the updated version of what you have. It's going to be a new furnace, new coil, new condenser, higher SEER rating, better efficiency, but still like the same type of equipment. The next step beyond that is maintaining gas heating, electric cooling, but upgrading efficiency. And the interesting thing about that is that actually ends up being the most expensive one of the 4 that I've built. Are you familiar with natural gas No, I don't phase-outs? know about that. Okay, so it is something like, let's say for instance, like we have stovetops being phased out, we do have gas water heaters being phased out, We have gas furnaces being phased out. Are you familiar with what California's goal is and everything?"
+  },
+  {
+    "speaker": "B",
+    "start_ms": 197500,
+    "end_ms": 198540,
+    "text": "Yeah, some of that."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 198540,
+    "end_ms": 252110,
+    "text": "Yeah, really— it's a I like the idea, it's just kind of a lot. They want every house to have a panel. They want every 200-amp house to have a backup generator. They want every house to have solar, and they want every house to have a heat pump. And so heat pumps are the next option. Heat pumps are actually just got introduced some more rebates. So even though those are the best possible system to install, weirdly enough, those actually are getting quite affordable at the moment. I'm used to them being actually our most expensive option, but rebates have been introduced that have made it a lot more reasonable. And then when it comes to the the two different heating options. I just have two different types of heat pumps that I'm building for you. So let's just look at— So light."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 252110,
+    "end_ms": 258070,
+    "text": "To light, higher efficiency, and then two different types of heat pumps. Still same technology, and then two heat pumps."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 258070,
+    "end_ms": 344730,
+    "text": "Exactly. And so to start off with, it's always important to realize these are more expensive than investments, than your normal investment into a home. So I just wanted you to understand that a lot of our clients do use different monthly options to take care of them. But let's just break down what we do. So let's start off off with the like for like. Um, we always come with our guarantees. We have some really, really excellent guarantees that really just show you that we're going to do a great job for you. Um, we then start off with our first cost. This is a newest Nest thermostat. Um, we can switch this up. I just wanted to just simplify it, put something in that you guys are used to. It will be just the most modern version. And then we credit this back towards replacement at the very end. So this $549 will be credited back towards you. Then we talk about like steps, like what we need to do. AC removal, hallway and disposal, heater and removal. This is a really lengthy section. This is like typically roughly 1 day, this amount of work. We Remove, safely demolish, and dispose of your furnace. Remove, safely remove the refrigerant, demolish, and dispose of your AC. And that's, I think, like a pretty lengthy section."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 344730,
+    "end_ms": 345210,
+    "text": "Got it."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 345290,
+    "end_ms": 367530,
+    "text": "This next one may or may not come up, but I am including it as a line item. Okay. Just in case it becomes relevant. Sometimes when we have water damage, I do see decayed plywood in sections where there could be like mold growth or anything like that. If we're seeing anything like that, we just cut that plywood out and put new plywood in."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 367530,
+    "end_ms": 368010,
+    "text": "Okay."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 368010,
+    "end_ms": 369250,
+    "text": "That's in the inside."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 369250,
+    "end_ms": 369850,
+    "text": "Oh yeah."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 371130,
+    "end_ms": 388820,
+    "text": "Next, the new system is not going to be the same dimensions. It's going to be a little bit smaller or a little bit wider, a little bit taller, or something around there. And We do have to make sure the sheet metal connections fit to it. We do any sheet metal necessary."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 388900,
+    "end_ms": 389460,
+    "text": "Of course."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 389860,
+    "end_ms": 446100,
+    "text": "Outside we have a fuse box. That's where I remove it and work on it safely. We just put a new one in for you. All the new electrical— there will be some new electrical in there. Currently there's a little on/off switch in there called a safety shutoff. We always come with a new one. Any new thermostat wiring or connections, any new electrical whips, we install that for you. Got it. We have circuit breakers. On the AC, we just prefer to have a brand new circuit breaker, so we just include that with it. Thermostat wire communication wire— this just means if there is a need to rerun a thermostat wire, we absolutely would. And then HVAC permanent— we always pull permits. There is a caveat for um, permit, replace— pulling— usually we like to do a HERS test as well. Have you ever heard of that before?"
+  },
+  {
+    "speaker": "B",
+    "start_ms": 447380,
+    "end_ms": 449180,
+    "text": "No, I don't know what the HERS test is."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 449180,
+    "end_ms": 586500,
+    "text": "It's like an efficiency— it's a home efficiency test. Um, and I, I do know right now your home would not pass a HERS test, uh, because of the condition of the ducting, um, and a little bit of your insulation too. Um, so we'd love to do HERS tests, but In order for us to feel confident in doing that, we would need to do a little bit with your ducting or consider modifying it. What that would look like is something we do have a promotion going on currently is sealing your ductwork, which just means no replacement, but we go to every single connection and seal it thoroughly. And then we can include a a HERS PERT, test if we do that. Next, this is the total cost before any discounts. I do have a fair amount of discounts that I've included. This is again the like-for-like option. And just to explain what it comes with, I explained R-410A, the refrigerant, got phased out. We have the newest style here, R-32. This is basically just the new standard for refrigerant. It is considered to be better for the environment. It's just much less harmful to ozone layers. In general, 35% cooling savings, 30% heating savings. It is going to be the same similar type of technology. The SEER rating is up. You currently have a 12 SEER. We install a 15. And then we always include standard filtration for you as basic. The motor is an improvement, so the fan motor inside of the system is an improvement. Way more reliable and way quieter. That's basically what this comes. Now, a really cool thing: 10-year manufacturer warranty, 10-year compressor warranties. If you're on this maintenance program with us, we actually completely match the manufacturer warranties. Got it. It's essentially 10 years parts and 10-year manufacturer warranty. And then moving on, we'll just get to the first heat pump. Really very similar line items. I'm not going to go through every single one this time. I wanted to pause at this one though. The technology we're talking about with this heat pump is called an inverter. Have you ever heard of an inverter before?"
+  },
+  {
+    "speaker": "B",
+    "start_ms": 586500,
+    "end_ms": 587460,
+    "text": "I have. Yes."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 587540,
+    "end_ms": 643620,
+    "text": "Actually, you know what? I saw your mini split. It actually mimics that technology, but in a ducted sense. So that's a ductless heating and cooling system. This one, we have that same type of inverter technology where it ramps up and ramps down. Except we're just attaching it to the ductwork. So the main difference here, it is important to realize that it's going to heat and cool a little bit differently. In general, everything is going to be an improvement. Cooling will be significantly better. Usually we're talking like 60% utility bill savings. The thing about heating side, it's just important to note, usually they don't like absolutely kill it the same way old furnaces do. Old furnaces have flames, so obviously we're going to get really intense temperature coming out. These do heat a little bit less extreme, but still are totally capable."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 643980,
+    "end_ms": 644740,
+    "text": "I'm familiar with it."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 645220,
+    "end_ms": 645780,
+    "text": "You know about these?"
+  },
+  {
+    "speaker": "B",
+    "start_ms": 645780,
+    "end_ms": 646580,
+    "text": "Okay, perfect."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 646900,
+    "end_ms": 706200,
+    "text": "Everything else is the same: AC removal, hallway disposal, heater removal, plywood, circuit breaker, thermostat, permit. And there's the price before any discounts or rebates. We then have our discounts and rebates, which I realize I didn't include on the other option here, but starting off, this existed on your other estimate too, is $1,800 off because we're able to reuse the copper line set. Very resilient to time and corrosion. If my install crew does determine that your HVAC leak that you have right now is in your copper line, we just still take care of it. But even with this savings in place. Next we have the thermostat credit back towards you, and this is where we have some rebates. So Silicon Valley Clean Energy, I did just want to confirm, did you opt out of this program? You would have to manually opt out of it."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 706200,
+    "end_ms": 707040,
+    "text": "Yeah, I didn't know."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 707040,
+    "end_ms": 807710,
+    "text": "Okay, so you're good. So Silicon Valley Clean Energy is a $2,500 off towards heat pump updates. Next we have Tech, which is one that just barely got reintroduced like yesterday. So that's fantastic, that's really cool that it got introduced. And $1,500 off here, what this is, is the fact that we're removing both a furnace and AC qualifies you for this higher-end one. So we handle what we need to handle. There are things that you need to physically go in and do. The only one for The SVCE is you do— and this will be in a contract that you can just click on easily— you do need to submit a full PG&E bill, like every bit, every page off a PG&E bill. And then we do the rest. What they need from us is proof that we've installed an inverter system and the manufacturer label. —Got it. —So we take care of that. For tech, let's see. I think we just take care of this one for you. So, oh, you know what? This one does require a HERS test to be done. So for this area, I would love to include one of our promotions for you, which is where we just include a duct seal. And that would be something I can definitely do. So if that passes a HERS test, I think you're all good. So your client has a clear record with the city. Yeah, as long as you have no failed permits, then it should pass."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 808270,
+    "end_ms": 809510,
+    "text": "Failed permits meaning?"
+  },
+  {
+    "speaker": "A",
+    "start_ms": 809510,
+    "end_ms": 813310,
+    "text": "Like you tried to pull a permit and it didn't, didn't work or pass, it didn't pass inspection."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 813310,
+    "end_ms": 818870,
+    "text": "I see, I see. For this? For your home. Because there was something? Okay, no problem."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 818870,
+    "end_ms": 824870,
+    "text": "Okay, so it looks like you would qualify for this. The next option will go to— And."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 824870,
+    "end_ms": 825630,
+    "text": "What was that option?"
+  },
+  {
+    "speaker": "A",
+    "start_ms": 825630,
+    "end_ms": 826510,
+    "text": "Oh, total price?"
+  },
+  {
+    "speaker": "B",
+    "start_ms": 826510,
+    "end_ms": 829850,
+    "text": "No, no, what was that option that you just showed me? Yep."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 830010,
+    "end_ms": 928640,
+    "text": "So you can actually see what's kind of funny is it's relatively around the same price. Yeah. And actually a little bit less expensive, weirdly. Yeah. And what's really cool, I was actually talking to Alex, I was really impressed. I, I just built your best possible heat pump. Um, this is like our branded unit, it's a Daikin. Um, Daikin we love to work with because they really like us. Um, If you ever look up Daikin products on Google and you like look up like install videos, you'll actually see my company installing them because we do the worldwide training for how to install Daikin. So we just have a great partnership with them. So we like to install them. But what's interesting is Bryant does have a corner on a type of technology. Heat pumps on occasion enter a defrost cycle, which is where it briefly stops heating and it just runs itself alone to heat itself back up. These are known to not really enter that, um, and it's just because of the way their coils are built. They have a better type of metal derivative in it that is better at dissipating its own heat and keeping itself warm. The only time these ever enter defrost, which we won't ever get to here in California, is when they enter 18 degrees Fahrenheit. So it just won't happen. And it's just really funny, if we look at like the really high-end furnace, it's just like we really climb the cost. I just— it's substantial."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 929040,
+    "end_ms": 931440,
+    "text": "None of these options moving the unit to the top?"
+  },
+  {
+    "speaker": "A",
+    "start_ms": 931440,
+    "end_ms": 963820,
+    "text": "No, currently I haven't built that. Um, it does— we do have an attic package I would actually have to modify these estimates to do that. The reason I'm starting like this is just, I just wanted you to understand what it would look like to keep it in the closet. Sure. So when it comes to keeping it in the closet, we are completely fine moving it to your attic. Completely fine. The thing I like to make sure my clients understand is serviceability, maintenance, and efficiency. That is the best location."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 963820,
+    "end_ms": 965100,
+    "text": "Yeah, because it's too hot up there."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 965100,
+    "end_ms": 965700,
+    "text": "Precisely."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 965700,
+    "end_ms": 967180,
+    "text": "What about moving it to the garage?"
+  },
+  {
+    "speaker": "A",
+    "start_ms": 967180,
+    "end_ms": 968460,
+    "text": "That would be way harder. Harder?"
+  },
+  {
+    "speaker": "B",
+    "start_ms": 969580,
+    "end_ms": 969860,
+    "text": "Harder."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 969860,
+    "end_ms": 970140,
+    "text": "Harder?"
+  },
+  {
+    "speaker": "B",
+    "start_ms": 970140,
+    "end_ms": 970700,
+    "text": "Harder."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 971740,
+    "end_ms": 1060550,
+    "text": "Like I said— So much more work. We would actually be forced to replace your ductwork entirely. Okay. And with this, the benefit of moving it up to the attic though is you do get a full closet. In general, it is a pretty— in regards to airflow that enters the home, it's a pretty nice spot. It's just we do have to do some modifications. So just to explain an attic install, that intake would no longer be used. That's right. We would add one probably close to the center of the house, and our systems are very quiet, but it is just something that we will have airflow here now. Sure. And then we do have to run some new electrical. If we're not doing a new gas line, that's great, but we do have to install— we would have to install the intake here. And yeah, closet systems, in regards to what the system itself likes, is the best location. But at the end of the day, these systems are built for you. So if we're moving into the attic, completely fine. I kind of forget off the top of my head how much it adds to the project. It is, depending on the severity of necessary, I do think it adds like at least $4,000 to it. But on the highest end, it would involve new ductwork, and then we'd add a fair amount to it."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1061430,
+    "end_ms": 1066310,
+    "text": "Okay, okay. Yeah, what we don't like about it there is not so much the cabinet, it's the noise."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1066310,
+    "end_ms": 1068370,
+    "text": "Oh, this is way quieter than any of our."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1068370,
+    "end_ms": 1068430,
+    "text": "Yeah."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1068430,
+    "end_ms": 1068610,
+    "text": "Units."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1068610,
+    "end_ms": 1071980,
+    "text": "That, that noise would be better."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1073500,
+    "end_ms": 1110130,
+    "text": "Yeah. And what I can even do as an extra way to make that noise even better is if we swap the grill. So the grill right now has louvers, right? So when airflow is pulled in and it does this, that naturally creates noise. Um, we can install an egg carton version that has just squares instead, and it's much, much better for airflow. And when that happens, it makes a lot quieter too. I did do a test one time on no change other than the grill, and it did decrease noise by 20%."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1110130,
+    "end_ms": 1110930,
+    "text": "When I did that."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1111730,
+    "end_ms": 1140030,
+    "text": "So 20% quieter. It would still get on the noise— not— it would be much less noisy than this, but If we did do the basic furnace, that's not going to be as quiet. But if we talk about inverters, those actually can sometimes be hardly even on type of thing. Like, you just— do you even hear it running? Right, right."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1140030,
+    "end_ms": 1145190,
+    "text": "So, okay, okay, that makes sense. Yeah, I I can, can hear it with the split unit."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1145190,
+    "end_ms": 1170680,
+    "text": "Yeah, so yeah, that technology gets introduced here. All that to say, if there's an incredible cooling demand. It still will pull a lot of airflow into itself, but that won't happen that consistently. It would happen when it breaks 100 or when it's 105, then it might be— it'll still be quieter than that, but it will get to like equivalent air pressure going across itself."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1170680,
+    "end_ms": 1175280,
+    "text": "Okay. Okay. All right. So the options I have are— can I see the prices again?"
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1175280,
+    "end_ms": 1205920,
+    "text": "Yeah. So all of these are going to be great options for you. I do have to take this call. Feel free to review this. Hello? Okay, um, I'm still talking to our client here about her options, so I don't know. Yeah."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1215760,
+    "end_ms": 1220800,
+    "text": "I see that all these are— this one vent to the side."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1221600,
+    "end_ms": 1238780,
+    "text": "Yes, that's a big difference too, is amount of room taken up outside. These are going to be taller systems, so it is actually— you know what, It'll be very, really, really, really close to the same height, but they're like this thin. But they go wide though."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1238780,
+    "end_ms": 1244500,
+    "text": "Yeah, yeah, yeah. But my experience with the other one is that it vents to the side, so it's kind of windy."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1244580,
+    "end_ms": 1246180,
+    "text": "It still will, it still will."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1246420,
+    "end_ms": 1249940,
+    "text": "Yeah, and what I like about this one is that it vents to the top."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1251180,
+    "end_ms": 1255700,
+    "text": "I can build a form of inverter that does do that."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1255860,
+    "end_ms": 1256420,
+    "text": "Yeah."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1258460,
+    "end_ms": 1258940,
+    "text": "If if that's— that's it."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1259100,
+    "end_ms": 1260900,
+    "text": "So they have these units that bends."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1260900,
+    "end_ms": 1261180,
+    "text": "Yeah."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1261980,
+    "end_ms": 1262260,
+    "text": "Upwards?"
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1262260,
+    "end_ms": 1308910,
+    "text": "It'S, uh, the brand is Bosch, uh, very highly reviewed, mostly actually highly reviewed from technicians, which is very cool. Um, technicians love working on them because they're very reliable. But I don't know where the Bosch should end up, but I do think it would be, uh, roughly in that same area. The only thing we can find out with Bosch in a second But you see how this says Energy Star high heat? Mm-hmm. Whenever you see Energy Star, that actually can qualify you for one further rebate that you have to deal with completely on your own. We can't help you. It's a tax cut rebate, and usually if you qualify for it, it's either $1,000 or $2,000. If we don't have Energy Star on it, you can't have that rebate."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1308910,
+    "end_ms": 1309990,
+    "text": "And Bosch doesn't have that?"
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1309990,
+    "end_ms": 1310710,
+    "text": "I can find out."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1310710,
+    "end_ms": 1313260,
+    "text": "Okay. Okay, okay, got it. Got it."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1313420,
+    "end_ms": 1314860,
+    "text": "Want me to just find out real quick?"
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1316700,
+    "end_ms": 1317420,
+    "text": "Um, sure, sure."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1317420,
+    "end_ms": 1320260,
+    "text": "Okay, let me just modify this estimate to be a Bosch."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1320260,
+    "end_ms": 1321420,
+    "text": "But leave that one there. I will."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1321420,
+    "end_ms": 1442220,
+    "text": "I'm just going to duplicate it and we'll switch it over to a Bosch. Okay, it does have Energy on Star it. So the difference is this one will have— it won't have the high heat feature. So let me just get— where did I put that estimate? Is this one right? So now we have— it's funny, they all end up being in the same price range. So it's, um, again, in regards to technology, um, the only thing that the Bryant has over the other ones is that it doesn't enter defrost as often. In California, though, we really don't end defrosting that much."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1442540,
+    "end_ms": 1447300,
+    "text": "I had a heat pump before in another place, never had a problem with it. Yeah, here and it was 20 years."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1447300,
+    "end_ms": 1458460,
+    "text": "Ago, and it was here in California. Yeah, so I think it's just, it will just very rarely enter a defrost cycle, but this one just has that better feature. Yeah, exactly."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1458460,
+    "end_ms": 1463340,
+    "text": "Yeah, okay, okay. And how long does it take to install the system?"
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1463820,
+    "end_ms": 1501170,
+    "text": "If we are doing a heat pump, it's going to be roughly 2 or 3 days because there is a lot of work that that goes into a heat pump. If it was a gas system to existing AC, I would say 1 to 2 days. And then there is still a promotion I haven't even included in any of these, and that would be duct sealing. And those— that also can take close to a day too. But depending on time frames, we have an install crew or 2 out here for you. If you have 2, it really speeds things things up. So that's either 2 guys or 4 guys."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1501570,
+    "end_ms": 1516170,
+    "text": "Okay, okay. And, um, all right, I understand the options. That's fine. I'm not— I would be interested on, on, on the heat pump, uh, maybe these, uh, these 2. I'm not interested on the gas."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1516170,
+    "end_ms": 1516530,
+    "text": "Sure."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1516690,
+    "end_ms": 1520010,
+    "text": "And then the other thing I noticed is that you also have financing."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1520010,
+    "end_ms": 1523010,
+    "text": "I do, yeah. You go."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1523490,
+    "end_ms": 1527650,
+    "text": "So for financing, can you show me the monthly payment and for how long is that?"
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1527810,
+    "end_ms": 1600370,
+    "text": "So we different have options. We have— let's go to the Bosch since that's the one that you like the idea of having airflow up. We'll look at financing. So we'll look at one-time offers, July. Okay, so these are just all of our options that we have. So we have a 120-month, 8.99% interest with autopay, so you don't have to do anything. 180, so much longer term, with 9.99%. These two are our most commonly used. GoodLeap actually just barely gave us access to this this month. It was supposed to end on the 15th, so I'm surprised it's still going on. But the 12 months no interest just means that if you do pay it off in 12 months, You just pay the same as cash, like there's no interest rate or anything. This is just a very common one because the low interest rate, and it just goes on for a little bit of a longer term. And yeah, I think when it comes to this one that we're seeing."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1606450,
+    "end_ms": 1606730,
+    "text": "When."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1606730,
+    "end_ms": 1614190,
+    "text": "It comes to this payment that we're seeing there. That's including the $5.991 for this, for the 60 months."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1614910,
+    "end_ms": 1626330,
+    "text": "60 months, so 5 years of 5-year, uh, $335,000, and that, um, that includes a, the promotions area."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1626330,
+    "end_ms": 1633770,
+    "text": "And okay, yeah, there's still some line items in regards to promotions I haven't included, but, um, this is baseline."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1633770,
+    "end_ms": 1634150,
+    "text": "At."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1634150,
+    "end_ms": 1634410,
+    "text": "Equipment."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1634410,
+    "end_ms": 1640230,
+    "text": "The And what is the monthly payment with the one that you showed me that I can pay off earlier?"
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1640790,
+    "end_ms": 1664710,
+    "text": "In a year? That type of one? So you don't need to pay anything for a full year if you don't want. You actually do have the ability to take a year off of payments entirely. But But then? then if it goes to that, I think it's not a nasty interest rate, it's something around 10%. Oh, I see what you're saying. It's not a horrible, horrible interest rate, but there is an interest rate there."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1664710,
+    "end_ms": 1669360,
+    "text": "Oh, so basically paying the full amount within the Then year. you— and whatever."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1669360,
+    "end_ms": 1687280,
+    "text": "But the nice thing is, is you don't need to pay anything for the year either. So if we did pay it off in 12 payments, let's say, it would be a little bit over $2,000 a month."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1688080,
+    "end_ms": 1689360,
+    "text": "Because it's within a year."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1689440,
+    "end_ms": 1741743,
+    "text": "Within a year. But then I think the terms actually go really, really close. 5 years of, I think, 9.99% from there. But the nice thing though is let's say you don't pay it off in full. Let's say you go to the year and maybe you put $18,000 down. So we still have a remaining balance of— so remaining balance of $8,422. What then happens is that interest only applies to that remaining balance, so we only get the remaining balance. So that would then— divided by— yeah, so we just get that remaining amount and then divide it by 60. That would be like your monthly."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1741743,
+    "end_ms": 1742010,
+    "text": "Yeah, I."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1742010,
+    "end_ms": 1742116,
+    "text": "Payment."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1742116,
+    "end_ms": 1744730,
+    "text": "Get it. For 5 more years."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1744970,
+    "end_ms": 1748970,
+    "text": "But yeah, but then you can pay it off early and it's no big deal. Of course."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1749190,
+    "end_ms": 1765070,
+    "text": "I get it. Okay, so look, I'd like to speak with my wife about all the options. Email me these, and then of course, let's go over what you did today, and then I'll just discuss this with my wife."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1765070,
+    "end_ms": 1765990,
+    "text": "Sure, yeah."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1766150,
+    "end_ms": 1770630,
+    "text": "I like the idea of the thing being quieter and more efficient."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1770710,
+    "end_ms": 1771230,
+    "text": "Yeah."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1771230,
+    "end_ms": 1772870,
+    "text": "And not having gas leaks in the future."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1772870,
+    "end_ms": 1780460,
+    "text": "Yeah, so how about this? Let me bring the, the estimates down to just two of them. I'll, I'll just eliminate this one."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1780460,
+    "end_ms": 1780620,
+    "text": "Yep."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1781180,
+    "end_ms": 1838260,
+    "text": "Eliminate that one. Yeah. And the only thing I just want to make sure is clear, on my end, it would be so much easier if I didn't have to charge for the repair today, and if we actually just basically considered it as a complimentary thing for you. So if we did feel comfortable with signing, what that would just look like on your end would just be a $1,000 down payment. The other thing is we can see what options you qualify for in regards to financing. Yeah. And if that's the case, if we have financing, then I don't even need a down payment today. We would just do just the financing side of it. And we do come with a— every contractor that's reputable comes with this guarantee here. So as you're talking to your wife, anything weird comes up, we even have this notice right here. So we always have a reputable 3-day right to cancel."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1838820,
+    "end_ms": 1843480,
+    "text": "Yeah, no, we won't do that today. Okay, sure. You send me information. the Yeah, I'll talk to her."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1843480,
+    "end_ms": 1843620,
+    "text": "Sure."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1843940,
+    "end_ms": 1846260,
+    "text": "And then we'll make a decision. Absolutely."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1846260,
+    "end_ms": 1895830,
+    "text": "And then, um, within 15 days, I will completely credit that back towards it. Okay, so, um, I'm gonna pretty these estimates up a little bit more, and I'll include include the duct sealing promotion. And because tech is needing a HERS test, we actually just kind of have to do that anyways. So I'm going to modify it a little bit. And what you'll see that's new when I send it to you is permit and HERS test. You'll see a duct seal cost, but then if you keep scrolling down, you would see a credit it back as a promotion. So, so great. We'll go ahead, I'll eliminate both of the gas options, and we'll stay with the Bryant and the Bosch."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1895830,
+    "end_ms": 1896390,
+    "text": "Yes."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1897030,
+    "end_ms": 1913050,
+    "text": "And very cool. And let me go ahead and get the $1,000 for today. $1,009. So do you need a Visa or MasterCard? Let's see, what is it?"
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1913050,
+    "end_ms": 1923090,
+    "text": "I think it's a MasterCard. If I can find it."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1924290,
+    "end_ms": 1924930,
+    "text": "Always important."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1926450,
+    "end_ms": 1927090,
+    "text": "There you go."
+  },
+  {
+    "speaker": "A",
+    "start_ms": 1927090,
+    "end_ms": 1927490,
+    "text": "Great."
+  },
+  {
+    "speaker": "B",
+    "start_ms": 1927970,
+    "end_ms": 1928770,
+    "text": "It's the back. number's on My on the back."
+  }
+]
